@@ -2,3 +2,7 @@ node_modules/
 frontend/node_modules/
 .env
 .DS_Store
+backend/.DS_Store
+frontend/.DS_Store 
+backend/services/.DS_Store
+
